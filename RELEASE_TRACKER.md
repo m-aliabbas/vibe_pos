@@ -4,6 +4,7 @@ This file is the source-of-truth summary for application releases. Add user-visi
 
 ## Unreleased
 
+- Fixed: WhatsApp stopped connecting because WhatsApp rejects neonize 0.9.0 ("Client outdated (405)"). Updated neonize to 0.13.0 and protobuf to 7.37.1.
 - Fixed: databases first created by v1.0.26 failed to start on v1.0.30 ("no such column: version"). v1.0.26 used a different migration table; its history is now kept as `schema_migrations_v1026` and the upgrade continues automatically.
 
 

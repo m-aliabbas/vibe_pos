@@ -134,7 +134,7 @@ markupsafe==3.0.3
     # via mako
 msgpack==1.2.2
     # via cachecontrol
-neonize==0.9.0
+neonize==0.13.0
     # via -r backend/win_requirements.txt
 oauth2client==4.1.3
     # via pydrive2
@@ -157,7 +157,7 @@ proto-plus==1.28.2
     # via
     #   google-api-core
     #   google-cloud-firestore
-protobuf==7.36.2
+protobuf==7.37.1
     # via
     #   -r backend/win_requirements.txt
     #   google-api-core
